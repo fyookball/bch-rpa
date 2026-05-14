@@ -1,0 +1,61 @@
+{
+  "name": "bch-rpa",
+  "version": "1.0.0",
+  "description": "Bitcoin Cash Reusable Payment Addresses (RPA) - pure TypeScript over libauth",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://git.xulu.tech/selene.cash/bch-rpa.git"
+  },
+  "homepage": "https://git.xulu.tech/selene.cash/bch-rpa",
+  "bugs": {
+    "url": "https://git.xulu.tech/selene.cash/bch-rpa/issues"
+  },
+  "author": "Kallisti.cash",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bitcoin-cash",
+    "bch",
+    "rpa",
+    "reusable-payment-address",
+    "privacy",
+    "stealth-address",
+    "libauth"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm run test"
+  },
+  "dependencies": {
+    "@bitauth/libauth": "^3.0.0"
+  },
+  "peerDependencies": {
+    "@noble/secp256k1": "^2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@noble/secp256k1": { "optional": true }
+  },
+  "devDependencies": {
+    "@noble/secp256k1": "^2.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "license": "MIT"
+}
